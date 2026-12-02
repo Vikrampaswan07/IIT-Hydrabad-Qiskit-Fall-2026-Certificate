@@ -68,8 +68,8 @@ P_max(R) = Δ² / (Δ² + (g/2)²)
 | 1.5 | ≈ 0.64 | 0.640 |
 
 <p align="center">
-  <img src="figures/probability_vs_time.png" width="48%" />
-  <img src="figures/entanglement_vs_time.png" width="48%" />
+  <img src="probability_vs_time.png" width="48%" />
+  <img src="entanglement_vs_time.png" width="48%" />
 </p>
 
 **Key findings:**
